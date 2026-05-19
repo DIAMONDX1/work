@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Home.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <div class="head">
+            <h1>แบบฟอร์มขอใช้บริการงานวัตกรรมการจัดการข้อมูล</h1>
+            <form action="Home.php" method="post">
+                <label for="my_date">เลือกวันที่</label>
+                <input type="date" id="my_date" name="my_date" required>
+
+                <label for="name">ชื่อผู้ขอใช้บริการ</label>
+                <input type="text" id="name" name="name" placeholder="กรุณากรอกชื่อ-นามสกุล" required>
+
+                <label for="age">E-mail</label>
+                <input type="text" id="age" name="age" placeholder="กรุณากรอก E-mail" required>
+
+                <label for="address">หน่วยงาน</label>
+                <input type="text" id="address" name="address" placeholder="กรุณากรอกหน่วยงาน" required>
+
+                <label for="phone">เบอร์โทรศัพท์</label>
+                <input type="text" id="phone" name="phone" placeholder="กรุณากรอกเบอร์โทรศัพท์" required>
+
+                <label for="position">โปรดระบุรายละเอียด/ข้อมูล ที่ต้องการ</label>
+                <input type="text" id="position" name="position" placeholder="กรุณากรอกรายละเอียด/ข้อมูล ที่ต้องการ" required>
+
+                <label for="purpose">วัตถุประสงค์การนำไปใช้</label>
+                <input type="text" id="purpose" name="purpose" placeholder="กรุณากรอกวัตถุประสงค์การนำไปใช้" required>
+                
+                <label for="my_date">ระบุวันที่ขอรับงาน</label>
+                <input type="date" id="my_date" name="my_date" required>
+                
+                <input type="submit" value="ส่งข้อมูล">
+            </form>
+        </div>
+    </div>
+</body>
+</html>
